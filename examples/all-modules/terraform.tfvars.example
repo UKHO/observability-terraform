@@ -1,0 +1,4 @@
+elasticsearch_endpoint = "https://example.invalid:9200"
+kibana_endpoint        = "https://example.invalid:5601"
+elasticsearch_api_key = "REPLACE_WITH_A_NON_PRODUCTION_KEY"
+kibana_api_key        = "REPLACE_WITH_A_NON_PRODUCTION_KEY"
